@@ -1,0 +1,21 @@
+# Virtual environment
+venv/
+
+# API keys — never commit this!
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Large model files (too big for GitHub)
+models/best_model.keras
+models/scaler.pkl
+
+# Streamlit config (optional)
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
